@@ -17,9 +17,10 @@
 <p align="center">
   <a href="https://noizeetoyz.liquidnick.com">NoiZeeToYz</a>
 </p>
+
 ## Free singles
 
-Each one is its own plugin, free and open source under GPL-3.0. Click a module to open its repo.
+Each one is its own plugin, free and open source under GPL-3.0. Click a module to open its repo. Every module is fuzz-tested on each change with [Fuzzy Wuzzy Bear](https://github.com/NoiZeeToyZ/vcv-fuzz-action).
 
 <table>
 <tr>
@@ -104,5 +105,9 @@ The full MTX groovebox system as one paid plugin: grooveboxes for the Maschine J
 <td align="center" valign="top" width="25%"><a href="https://noizeetoyz.liquidnick.com/pack.html#m-dream-lab"><img src="img/pack/DreamLab.jpg" height="150" alt="DREAM LAB"><br><b>DREAM LAB</b></a><br><sub>A BACKDROP expander that dreams up new backgrounds</sub></td>
 </tr>
 </table>
+
+## For developers: Fuzzy Wuzzy Bear
+
+[**Fuzzy Wuzzy Bear**](https://github.com/NoiZeeToyZ/vcv-fuzz-action) is our free module fuzzer for VCV Rack, as a GitHub Action. Add five lines to your workflow and every module of your plugin gets hammered with AddressSanitizer + UBSan: odd inputs, menus, patches, sample rates and threads. Free and open source (GPL-3.0), on the [GitHub Marketplace](https://github.com/marketplace/actions/fuzzy-wuzzy-bear).
 
 More news at [noizeetoyz.liquidnick.com](https://noizeetoyz.liquidnick.com) and [liquidnick.com](https://www.liquidnick.com).
