@@ -67,7 +67,7 @@ NoiZee ToyZ instruments and effects for your DAW (Windows VST3, Mac VST3 and AU)
 </tr>
 </table>
 
-## The NoiZee ToyZ pack: coming soon to the VCV Library
+## The NoiZee ToyZ SynTHBloK MTX series - COMING SOON
 
 The full MTX groovebox system as one paid plugin: grooveboxes for the Maschine JAM, a song composer, the RANDROYD track generator, BACKDROP and more. Sets will be sold through the VCV Library. MTX-1, MTX-8 and PULSE above are already free. Details on the [pack page](https://noizeetoyz.liquidnick.com/pack.html).
 
