@@ -5,14 +5,18 @@
 <h1 align="center">NoiZee ToyZ</h1>
 
 <p align="center">
-  <b>SynTHBloK</b> modules for <a href="https://vcvrack.com">VCV Rack 2</a> by Liquid Nick<br>
-  Synth voices, filters, drums, effects and tools, built for hard techno and acid.
+  <b>NoiZee ToyZ</b>: <a href="https://vcvrack.com">VCV Rack 2</a> modules and VST3 plugins by Nick Kollmann<br>
+  Synth voices, filters, drums, effects and grooveboxes, built for hard techno and acid.<br>
+  Free singles and a paid MTX pack.
 </p>
 
 <p align="center">
   <a href="https://www.liquidnick.com">liquidnick.com</a>
 </p>
 
+<p align="center">
+  <a href="https://noizeetoyz.liquidnick.com">NoiZeeToYz</a>
+</p>
 ## Free singles
 
 Each one is its own plugin, free and open source under GPL-3.0. Click a module to open its repo.
