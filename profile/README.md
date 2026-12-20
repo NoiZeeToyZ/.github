@@ -41,13 +41,13 @@ The installer clears out the older one-module SynTHBloK plugins, so no module sh
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Kick"><img src="img/Kick.jpg" height="150" alt="KICK"><br><b>KICK</b></a><br><sub>Hard techno kick with a schranz rumble tail</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-SnareHat"><img src="img/SnareHat.jpg" height="150" alt="SNARE / HAT"><br><b>SNARE / HAT</b></a><br><sub>Techno snare plus metallic open/closed hats</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Euclid"><img src="img/Euclid.jpg" height="150" alt="EUCLID"><br><b>EUCLID</b></a><br><sub>Four-channel Euclidean rhythm generator</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MixFire"><img src="img/Mix24.jpg" height="150" alt="MIX-8 / 12 / 24"><br><b>MIX-8 / 12 / 24</b></a><br><sub>Stereo mixers with drive, air, glue, mute/solo and an aux FX bus</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MixFire"><img src="img/Mix24.jpg" height="150" alt="MIX-6 / 8 / 12"><br><b>MIX-6 / 8 / 12</b></a><br><sub>Stereo mixers with drive, air, glue, mute/solo and an aux FX bus</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-BlokMaster"><img src="img/BlokMaster.jpg" height="150" alt="BLOKMASTER"><br><b>BLOKMASTER</b></a><br><sub>Mastering strip: EQ, glue, punch, limiter, stereo tools</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-PlayerPlus"><img src="img/Player.jpg" height="150" alt="PLAYER PLUS + MIDI+"><br><b>PLAYER PLUS + MIDI+</b></a><br><sub>MIDI file player with a watch folder and piano-roll view</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-JamProbe"><img src="img/JamProbe.jpg" height="150" alt="JAM PROBE"><br><b>JAM PROBE</b></a><br><sub>MIDI monitor and test sender for mapping controllers</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Blanks"><img src="img/Blank.jpg" height="150" alt="BLANK"><br><b>BLANK</b></a><br><sub>NoiZee ToyZ blank panels, 1 to 32 HP</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Blanks"><img src="img/Blank.jpg" height="150" alt="BLANK"><br><b>BLANK</b></a><br><sub>Blank panels that stretch to fill any gap</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MTX8"><img src="img/Matrix8.jpg" height="150" alt="MTX-8"><br><b>MTX-8</b></a><br><sub>8x8 groovebox with 8 synth voices, in key, random grooves</sub></td>
