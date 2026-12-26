@@ -2,7 +2,7 @@
 
 <img src="../profile/img/pack/Duo.jpg" height="380" alt="MTX-DUO in VCV Rack">
 
-Two mono synths, LEAD and BASS, in one panel. Each has two morphing oscillators with hard sync, FM and a sub, a 24 dB filter with its own envelope, ADSR, drive and glide. An 8-step note grid sequences both in a chosen key and scale, with 8 patterns, clock, reset and run inputs, and audio, pitch and gate outputs per voice. A FORGE FX section runs the duo through shuffle, glitch, robot, pulse and warp delay.
+Two mono synths, LEAD and BASS, in one panel. Each has two morphing oscillators with hard sync, FM and a sub, a filter with drive, an envelope and glide. An 8-step note grid plays both in a key and scale you choose, with 8 patterns, clock, reset and run inputs, and audio, pitch and gate outputs per voice. The FX section has DRIVE, MOTION, DELAY and SPACE, and each one can work on the lead, the bass or both.
 
 ## The NoiZee ToyZ pack
 

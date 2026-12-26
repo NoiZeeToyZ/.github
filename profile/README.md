@@ -18,7 +18,7 @@
   <a href="https://noizeetoyz.liquidnick.com">NoiZeeToYz</a>
 </p>
 
-## Free: SynTHBloK 2.4.2, 31 modules in one plugin
+## Free: SynTHBloK, 31 modules in one plugin
 
 Every free NoiZee ToyZ module in one plugin, free and open source under GPL-3.0: source and releases in **[NoiZeeToyZ/SynTHBloK](https://github.com/NoiZeeToyZ/SynTHBloK)**.
 Download the installer for Windows, Mac or Linux from [noizeetoyz.liquidnick.com](https://noizeetoyz.liquidnick.com/modules.html), or add **SynTHBloK** from Rack's Library menu.
@@ -35,7 +35,7 @@ The installer clears out the older one-module SynTHBloK plugins, so no module sh
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Resonator"><img src="img/Resonator.jpg" height="150" alt="RESONATOR"><br><b>RESONATOR</b></a><br><sub>Stereo modal resonator: metal, wood, membrane, tube</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-CharacterDelay"><img src="img/FX.jpg" height="150" alt="CHARACTER DELAY"><br><b>CHARACTER DELAY</b></a><br><sub>Stereo delay with eight characters, from tape to reverse</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-GrainForge"><img src="img/GrainForge.jpg" height="150" alt="GRAIN-FORGE"><br><b>GRAIN-FORGE</b></a><br><sub>Clock-locked shuffle, glitch, robot, pulse and warp delay</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-StereoPhaser"><img src="img/Stereo.jpg" height="150" alt="STEREO PHASER"><br><b>STEREO PHASER</b></a><br><sub>Width, tilt, air, glue, punch and clip with an analyzer</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-StereoPhaser"><img src="img/Stereo.jpg" height="150" alt="STEREO PHASER"><br><b>STEREO PHASER</b></a><br><sub>Width, tilt, air, glue, punch and clip, with a live stereo display</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Kick"><img src="img/Kick.jpg" height="150" alt="KICK"><br><b>KICK</b></a><br><sub>Hard techno kick with a schranz rumble tail</sub></td>
@@ -45,7 +45,7 @@ The installer clears out the older one-module SynTHBloK plugins, so no module sh
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-BlokMaster"><img src="img/BlokMaster.jpg" height="150" alt="BLOKMASTER"><br><b>BLOKMASTER</b></a><br><sub>Mastering strip: EQ, glue, punch, limiter, stereo tools</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-PlayerPlus"><img src="img/Player.jpg" height="150" alt="PLAYER PLUS + MIDI+"><br><b>PLAYER PLUS + MIDI+</b></a><br><sub>MIDI file player with a watch folder and piano-roll view</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-PlayerPlus"><img src="img/Player.jpg" height="150" alt="PLAYER PLUS + MIDI+"><br><b>PLAYER PLUS + MIDI+</b></a><br><sub>MIDI file player with a watch folder, Python scripts and a piano roll</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-JamProbe"><img src="img/JamProbe.jpg" height="150" alt="JAM PROBE"><br><b>JAM PROBE</b></a><br><sub>MIDI monitor and test sender for mapping controllers</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Blanks"><img src="img/Blank.jpg" height="150" alt="BLANK"><br><b>BLANK</b></a><br><sub>Blank panels that stretch to fill any gap</sub></td>
 </tr>
@@ -53,10 +53,10 @@ The installer clears out the older one-module SynTHBloK plugins, so no module sh
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MTX8"><img src="img/Matrix8.jpg" height="150" alt="MTX-8"><br><b>MTX-8</b></a><br><sub>8x8 groovebox with 8 synth voices, in key, random grooves</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MTX1"><img src="img/Jam.jpg" height="150" alt="MTX-1"><br><b>MTX-1</b></a><br><sub>8x8 trigger sequencer + touch-strip CV for the Maschine JAM</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Pulse"><img src="img/Pulse.jpg" height="150" alt="PULSE"><br><b>PULSE</b></a><br><sub>Triggerable LFO / VCA voice: sub kicks, flutter bass, pads</sub></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MTXEcho"><img src="img/Echo.jpg" height="150" alt="MTX-ECHO"><br><b>MTX-ECHO</b></a><br><sub>Stereo delay with twelve types, from ping-pong and tape to a multi-head space echo</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MTXEcho"><img src="img/Echo.jpg" height="150" alt="ECHO LOOP"><br><b>ECHO LOOP</b></a><br><sub>Stereo delay with twelve types and a 60-second looper (was MTX-ECHO)</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MTXLoop"><img src="img/Loop.jpg" height="150" alt="MTX-LOOP"><br><b>MTX-LOOP</b></a><br><sub>Eight-track loop sampler built on the MTX-ECHO looper</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-MTXLoop"><img src="img/Loop.jpg" height="150" alt="MTX-LOOP"><br><b>MTX-LOOP</b></a><br><sub>Eight-track loop sampler that keeps every loop in time</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-GlitchEcho"><img src="img/GlitchEcho.jpg" height="150" alt="GLITCH-ECHO"><br><b>GLITCH-ECHO</b></a><br><sub>Tempo-locked glitch and echo</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Grit"><img src="img/Grit.jpg" height="150" alt="GRIT"><br><b>GRIT</b></a><br><sub>Three-band saturator for the mids</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/SynTHBloK-Clokworx"><img src="img/Clokworx.jpg" height="150" alt="CLOKWORX"><br><b>CLOKWORX</b></a><br><sub>A clock for up to eight devices</sub></td>
@@ -93,7 +93,7 @@ The MTX groovebox system: MTX FORGE, MTX-DUO, MTX-DRUM, MTX QUAD, MTX-FX, MTX CO
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/.github/blob/main/pack/MatrixForge.md"><img src="img/pack/MatrixForge.jpg" height="150" alt="MTX FORGE"><br><b>MTX FORGE</b></a><br><sub>A groovebox built around the Maschine JAM</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/.github/blob/main/pack/MatrixForge.md"><img src="img/pack/MatrixForge.jpg" height="150" alt="MTX FORGE"><br><b>MTX FORGE</b></a><br><sub>A groovebox with a three-oscillator synth on every row</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/.github/blob/main/pack/Duo.md"><img src="img/pack/Duo.jpg" height="150" alt="MTX-DUO"><br><b>MTX-DUO</b></a><br><sub>Two mono synths, LEAD and BASS, in one panel</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/.github/blob/main/pack/Drum.md"><img src="img/pack/Drum.jpg" height="150" alt="MTX-DRUM"><br><b>MTX-DRUM</b></a><br><sub>A drum-synth groovebox</sub></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/NoiZeeToyZ/.github/blob/main/pack/MtxQuad.md"><img src="img/pack/MtxQuad.jpg" height="150" alt="MTX QUAD"><br><b>MTX QUAD</b></a><br><sub>The QUAD synth voice played by an 8x8 note grid</sub></td>
