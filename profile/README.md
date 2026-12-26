@@ -18,7 +18,7 @@
   <a href="https://noizeetoyz.liquidnick.com">NoiZeeToYz</a>
 </p>
 
-## Free: SynTHBloK 2.4.1, 31 modules in one plugin
+## Free: SynTHBloK 2.4.2, 31 modules in one plugin
 
 Every free NoiZee ToyZ module in one plugin, free and open source under GPL-3.0: source and releases in **[NoiZeeToyZ/SynTHBloK](https://github.com/NoiZeeToyZ/SynTHBloK)**.
 Download the installer for Windows, Mac or Linux from [noizeetoyz.liquidnick.com](https://noizeetoyz.liquidnick.com/modules.html), or add **SynTHBloK** from Rack's Library menu.
